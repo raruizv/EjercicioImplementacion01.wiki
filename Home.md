@@ -25,3 +25,5 @@
 
 **Person**
 :
+
+En el siguiente enlace Usted encontar el enlace al [modelo de clases](https://app.genmymodel.com/api/projects/_x2xbcPpIEe2JlLbgf0QSMg/diagrams/_x2zQoPpIEe2JlLbgf0QSMg/svg) para este desarrollo
